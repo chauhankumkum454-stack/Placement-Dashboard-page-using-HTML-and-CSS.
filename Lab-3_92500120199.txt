@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Placement Portal - marwadi University</title>
+    <link rel="stylesheet"href="style.css"type="text/css" />
+</head>
+<body>
+    <header>
+        <div class="logo">Marwadiuniversity - Rajkort</div>
+        <nav class="top-nav">
+            <a href="#">Home</a>
+            <a href="#">About</a>
+            <a href="#">Contact</a>
+            <a href="#">Login</a>
+        </nav>
+    </header>
+
+    <div class="container">
+        <aside class="sidebar">
+       <a href="#">🏠 Home</a> 
+       <a href="#">🎓 Placement</a>
+       <a  href="#">💼 Recruit| Selector              
+       <a href="#">🧑‍🏫 Faculty</a>
+       <a href="#">📰 News</a>
+        </aside>
+
+        <main class="content">
+            <h2>Recent Placement</h2>
+            <div class="cards">
+                <img src="profes.avif" alt="profile" />
+                <h3>Het khandhediya</h3>
+                <p>L&T PVT LTD</p>
+                <P>Package: ₹4.5 LPA</P>
+            </div>
+             <div class="cards">
+                <img src="profes.avif" alt="profile" />
+                <h3>Kumkum Chauhan</h3>
+                <p>L&T PVT LTD</p>
+                <P>Package: ₹4.5 LPA</P>
+            </div>
+             <div class="cards">
+                <img src="profes.avif" alt="profile" />
+                <h3>Parlee Bhensadadia</h3>
+                <p>L&T PVT LTD</p>
+                <P>Package: ₹4.5 LPA</P>
+            </div>
+             <div class="cards">
+                <img src="profes.avif" alt="profile" />
+                <h3>Unnati patel</h3>
+                <p>L&T PVT LTD</p>
+                <P>Package: ₹4.5 LPA</P>
+            </div>
+             <div class="cards">
+                <img src="profes.avif" alt="profile" />
+                <h3>Yahvi mer</h3>
+                <p>L&T PVT LTD</p>
+                <P>Package: ₹4.5 LPA</P>
+            </div>
+            <footer>&copy; &copy;2025 Marwadi University - Rajkort</footer>
+        </main>
+        </div><div>
+</body>
+</html>
+
+Style.css  Code :
+body{
+    margin: 0px;
+    font-family:'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    background-color: white;
+}
+header {
+    background: rgb(17, 117, 239);
+    color:white;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 10px 20px;
+}
+
+.logo {
+    font-size: 20px;
+    font-weight: bold;
+}
+.top-nav a {
+    color:rgba(255, 255, 255, 0.954);
+    text-decoration: none;
+    margin-left: 20px;
+    background-color:grey;
+    padding: 7px;
+    box-shadow: 10px 2px 2px rgb(139, 133, 133);
+}
+
+.container {
+    display: flex;
+}
+img{
+    height:150px;
+    width:150px;
+}
+.sidebar{
+    width:200px;
+    min-height: calc(100vh-50px);
+    background: rgb(122, 165, 190);
+    padding-top: flex;
+    display: flex;
+    flex-direction:column;
+}
+.sidebar a:hover {
+    background: red;
+}
+.sidebar a{
+    text-decoration: none;
+    color:white;
+    margin: 10px;
+    background-color:rgb(149, 188, 225);
+    padding: 10px;
+}
+.content {
+    flex-grow: 1;
+    padding: 30px;
+}
+.cards{
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+
+}
+.card {
+    background:black;
+    border-radius: 250%;
+    box-shadow: 0 2px 6px gray;
+    padding: 15px;
+    width: 200px;
+    text-align: center;
+}
+.cards img{
+    width: 50%;
+    border-radius: 25%;
+    
+}
+footer {
+    text-align: center;
+    background: darkblue;
+    color: white;
+    padding: 10px 0;
+}
